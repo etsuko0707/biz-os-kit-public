@@ -1,0 +1,18 @@
+{
+  "name": "biz-os-kit-marketplace",
+  "owner": {
+    "name": "etsuko0707"
+  },
+  "metadata": {
+    "description": "biz-os-kit を配布する私的マーケットプレイス。git でホストし、複数デバイス／別アカウントへ同期する。",
+    "version": "0.2.0"
+  },
+  "plugins": [
+    {
+      "name": "biz-os-kit",
+      "source": "./biz-os-kit",
+      "description": "フリーランス／個人事業向けの業務OSキット（4コマンド＋4スキル＋Obsidian Vault雛形）。config.md を1回記入して使う。",
+      "version": "0.2.0"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "biz-os-kit",
+  "version": "0.2.0",
+  "description": "フリーランス／個人事業向けの業務OSキット。セッション開始・引き継ぎ・MTG準備・学び保存の4コマンドと、日程候補抽出（find-slots）・予定/TODO振り分け（scheduler-todo）・IGリール広告品質チェック・IGデザイン分析の4スキル、Obsidian『biz-OS』Vault雛形を同梱。設定はプロジェクト指示/CLAUDE.mdに記入して使う。",
+  "author": {
+    "name": "etsuko0707"
+  },
+  "keywords": ["freelance","obsidian","calendar","todo","instagram","marketing","productivity"],
+  "commands": "./commands",
+  "skills": "./skills"
+}

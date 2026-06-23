@@ -1,0 +1,5 @@
+.DS_Store
+*.log
+*.plugin
+node_modules/
+.obsidian/
